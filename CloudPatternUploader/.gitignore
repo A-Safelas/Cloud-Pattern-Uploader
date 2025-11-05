@@ -1,0 +1,30 @@
+# =========================================
+# SECRETS 
+# =========================================
+# This file contains local development secrets and should NEVER be committed.
+appsettings.Development.json
+
+# User secrets managed by the .NET CLI
+**/secrets.json
+
+# =========================================
+# .NET / VISUAL STUDIO / RIDER - CRITICAL
+# =========================================
+# Compiled output folders
+[Bb]in/
+[Oo]bj/
+
+# IDE-specific files
+.idea/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================================
+# OTHER COMMON FILES
+# =========================================
+*.log
+*.DS_Store
+Thumbs.db
